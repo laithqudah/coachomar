@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | Omar Smadi</title>
+  <meta name="description" content="Protected admin login for Omar Smadi Coaching.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Coach Omar Smadi home">
+      <span class="brand-mark">OS</span>
+      <span>Omar Smadi</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="login-section">
+      <form class="contact-form login-form" data-login-form>
+        <p class="eyebrow blue">Private dashboard</p>
+        <h1>Admin login</h1>
+        <p>Enter Omar's admin password to view booking requests.</p>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Admin password" autocomplete="current-password" required>
+        </label>
+        <button class="button primary" type="submit">Open dashboard</button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

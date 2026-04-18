@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Coaching | Omar Smadi</title>
+  <meta name="description" content="Book a consultation with Coach Omar Smadi for personal training or online coaching.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Coach Omar Smadi home">
+      <span class="brand-mark">OS</span>
+      <span>Omar Smadi</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="results.html">Results</a>
+      <a href="about.html">Coach</a>
+      <a class="active" href="contact.html">Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact page-contact" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">Book a consultation</p>
+        <h1>Tell Omar what you want to change.</h1>
+        <p>Share your main goal, location, and best contact method. The form sends your request to Omar's booking dashboard and supports online coaching clients in America.</p>
+        <a class="phone-link" href="tel:+962790000000">+962 79 000 0000</a>
+        <div class="contact-socials" aria-label="Social media links">
+          <a class="social-link instagram" href="https://www.instagram.com/omarsmadi_coach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">IG</span><span>Instagram</span></a>
+          <a class="social-link tiktok" href="https://www.tiktok.com/@omarsmadi_coach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">TT</span><span>TikTok</span></a>
+          <a class="social-link youtube" href="https://www.youtube.com/@OmarSmadiCoach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">YT</span><span>YouTube</span></a>
+        </div>
+      </div>
+      <form class="contact-form" data-contact-form>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="+962 79 000 0000" autocomplete="tel">
+        </label>
+        <label>
+          Goal
+          <select name="goal" required>
+            <option value="">Choose a goal</option>
+            <option>Build muscle</option>
+            <option>Lose fat</option>
+            <option>Move better</option>
+            <option>Sport performance</option>
+          </select>
+        </label>
+        <label>
+          Preferred program
+          <select name="program" data-program-select>
+            <option value="">Not sure yet</option>
+            <option>Strength Foundations</option>
+            <option>Body Rebuild</option>
+            <option>Athletic Performance</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Tell me your location, schedule, equipment, injuries, and where you are starting from"></textarea>
+        </label>
+        <button class="button primary" type="submit">Request a session</button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="faq">
+      <div class="section-heading">
+        <p class="eyebrow blue">Questions</p>
+        <h2>Before you book.</h2>
+      </div>
+      <details>
+        <summary>Do I need gym experience?</summary>
+        <p>No. The first plan can start with the basics and grow as your technique improves.</p>
+      </details>
+      <details>
+        <summary>Can I train online?</summary>
+        <p>Yes. Online clients in America can receive workouts, check-ins, progress reviews, and message support without needing to meet in person.</p>
+      </details>
+      <details>
+        <summary>Will I get a nutrition plan?</summary>
+        <p>You will get practical nutrition targets and habit coaching matched to your goal.</p>
+      </details>
+      <details>
+        <summary>How does Omar monitor online clients?</summary>
+        <p>Clients can send weekly updates with workout logs, progress photos, body weight, measurements, energy, sleep, steps, and notes. Omar reviews the check-in and updates the plan.</p>
+      </details>
+      <details>
+        <summary>What should I include in my first message?</summary>
+        <p>Include your location, goal, training history, available equipment, current schedule, injuries, and whether you prefer WhatsApp, email, or social media contact.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Omar Smadi Coaching</p>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="mailto:omar.smadi@example.com">omar.smadi@example.com</a>
+    </div>
+    <div class="social-links" aria-label="Social media links">
+      <a class="social-link instagram" href="https://www.instagram.com/omarsmadi_coach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">IG</span><span>Instagram</span></a>
+      <a class="social-link tiktok" href="https://www.tiktok.com/@omarsmadi_coach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">TT</span><span>TikTok</span></a>
+      <a class="social-link youtube" href="https://www.youtube.com/@OmarSmadiCoach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">YT</span><span>YouTube</span></a>
+      <a class="social-link facebook" href="https://www.facebook.com/omarsmadicoaching" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">FB</span><span>Facebook</span></a>
+      <a class="social-link linkedin" href="https://www.linkedin.com/in/omarsmadicoach" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">IN</span><span>LinkedIn</span></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
